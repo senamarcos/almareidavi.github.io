@@ -1,253 +1,221 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-
-    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1,
-      viewport-fit=cover">
-    <title>O Grande Almanaque do Reizinho Davi – Alethinos</title>
-    <meta name="description" content="Almanaque bíblico em PDF para
-      imprimir: 50 páginas de pinturas, labirintos, caça-palavras, jogos
-      da memória e curiosidades sobre o rei Davi.">
-    <link rel="stylesheet"
-href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&amp;family=Nunito:wght@400;600;800&amp;display=swap">
-    <style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O Grande Almanaque do Reizinho Davi – Alethinos</title>
+<meta name="description" content="Almanaque bíblico em PDF para imprimir: 50 páginas de pinturas, labirintos, caça-palavras, jogos da memória e curiosidades sobre o rei Davi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap">
+<style>
 :root{--sky:#dff1fb;--bg:#fffaf0;--card:#fff;--ink:#3b2a1a;--muted:#6b5a48;--sun:#ffc928;--sunink:#3b2a1a;--blue:#1f8fd6;--green:#4caf50;--brown:#7a4a22;--line:#ecd9b8;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#17324a;--bg:#1d1710;--card:#2a2117;--ink:#f6ead6;--muted:#c9b89e;--line:#4a3a26;--blue:#6cc0f5;color-scheme:dark}}
 :root[data-theme="dark"]{--sky:#17324a;--bg:#1d1710;--card:#2a2117;--ink:#f6ead6;--muted:#c9b89e;--line:#4a3a26;--blue:#6cc0f5;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Nunito,system-ui,sans-serif}
+
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;height:auto}
 h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;line-height:1.1;margin:0}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.hero{background:linear-gradient(var(--sky),var(--bg));padding:36px 0 64px}
-.brand{font-family:Fredoka,sans-serif;font-weight:700;color:var(--blue);letter-spacing:.04em}
-.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:28px}
-h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700}
+
+/* HERO */
+.hero{background:linear-gradient(var(--sky),var(--bg));padding:24px 0 56px;overflow:hidden}
+.logo{display:block;width:100%;max-width:320px;height:auto;margin:0 auto}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:20px}
+h1{font-size:clamp(2.1rem,7vw,4.2rem);font-weight:700;overflow-wrap:break-word}
+h1 .yellow{color:var(--sun);-webkit-text-stroke:2px var(--brown);paint-order:stroke fill}
 h1 em{font-style:normal;color:var(--blue)}
-.lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin:18px 0 26px}
-.btn{display:inline-block;background:var(--sun);color:var(--sunink);font:700 1.2rem Fredoka,sans-serif;padding:16px 30px;border-radius:999px;text-decoration:none;border:3px solid var(--brown);box-shadow:0 5px 0 var(--brown);transition:transform .1s,box-shadow .1s}
-.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--brown)}
+.lead{font-size:clamp(1.05rem,2.6vw,1.2rem);color:var(--muted);max-width:34em;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--sun);color:var(--sunink);font:700 1.2rem Fredoka,sans-serif;padding:16px 30px;border-radius:999px;text-decoration:none;text-align:center;border:3px solid var(--brown);box-shadow:0 5px 0 var(--brown);transition:transform .1s,box-shadow .1s;min-height:52px;-webkit-tap-highlight-color:transparent}
+.btn:hover,.btn:active{transform:translateY(2px);box-shadow:0 3px 0 var(--brown)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .small{font-size:.92rem;color:var(--muted);margin-top:14px}
 .cover{display:block;width:100%;height:auto;max-width:360px;margin:0 auto;border-radius:14px;border:4px solid var(--brown);box-shadow:12px 14px 0 rgba(122,74,34,.25);transform:rotate(2deg)}
-.cover .t1{font:700 1.2rem Fredoka,sans-serif;color:#fff;text-shadow:0 2px 0 #7a4a22}
-.cover .t2{font:700 2.6rem/.95 Fredoka,sans-serif;color:var(--sun);-webkit-text-stroke:2px #7a4a22;paint-order:stroke fill}
-.cover .t3{font:700 1.8rem/.95 Fredoka,sans-serif;color:#1f8fd6;-webkit-text-stroke:2px #fff;paint-order:stroke fill;margin-top:4px}
-.cover .sub{font-weight:800;font-size:.85rem;margin-top:10px}
-.cover .badge{position:absolute;left:12px;bottom:14px;background:#fff;border:3px solid #7a4a22;border-radius:12px;padding:4px 10px;font:700 .95rem Fredoka,sans-serif}
-.cover .pg{position:absolute;right:12px;bottom:14px;background:#e63946;color:#fff;border-radius:50%;width:70px;height:70px;display:grid;place-items:center;font:700 .8rem/1 Fredoka,sans-serif;transform:rotate(-8deg)}
-.cover .pg b{font-size:1.5rem;display:block}
-.cover .face{position:absolute;left:50%;top:50%;transform:translate(-50%,-30%);font-size:5.5rem}
+
+/* SEÇÕES */
 section{padding:56px 0}
-h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:10px}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);margin-bottom:10px}
 .sec-lead{color:var(--muted);max-width:36em;margin:0 0 32px}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.feat div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
+.feat>div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px}
 .feat .ic{font-size:2rem}
 .feat h3{font-size:1.25rem;margin:8px 0 6px}
 .feat p{margin:0;color:var(--muted);font-size:.98rem}
-.chap{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.chap div{border-radius:18px;padding:22px;border:3px solid var(--brown);background:var(--card)}
+.chap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.chap>div{border-radius:18px;padding:22px;border:3px solid var(--brown);background:var(--card)}
+.chap h3{font-size:1.3rem}
+.chap p{color:var(--muted);margin:8px 0 0}
 .chap .n{display:inline-block;background:var(--sun);color:var(--sunink);border-radius:999px;padding:2px 14px;font:700 .95rem Fredoka,sans-serif;margin-bottom:10px}
 .band{background:var(--sky)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
 ul.ok{list-style:none;padding:0;margin:0}
-ul.ok li{padding:8px 0 8px 34px;position:relative;border-bottom:1px dashed var(--line)}
-ul.ok li::before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
-.price{background:var(--card);border:4px solid var(--brown);border-radius:24px;padding:32px;text-align:center;max-width:440px;margin:0 auto;box-shadow:0 8px 0 var(--brown)}
+ul.ok li{padding:8px 0 8px 36px;position:relative;border-bottom:1px dashed var(--line)}
+ul.ok li::before{content:"✓";position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+
+/* PREÇO */
+.price{background:var(--card);border:4px solid var(--brown);border-radius:24px;padding:32px 24px;text-align:center;max-width:440px;margin:0 auto;box-shadow:0 8px 0 var(--brown)}
 .price .old{text-decoration:line-through;color:var(--muted)}
-.price .now{font:700 3.4rem Fredoka,sans-serif;color:var(--blue)}
-.price ul{list-style:none;padding:0;margin:16px 0 22px;text-align:left}
+.price .now{font:700 clamp(2.8rem,12vw,3.4rem) Fredoka,sans-serif;color:var(--blue)}
+.price ul{list-style:none;padding:0;margin:16px 0 22px;text-align:left;display:inline-block}
 .price li{padding:4px 0}
+
+/* FAQ */
 details{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
-summary{cursor:pointer;font:700 1.1rem Fredoka,sans-serif}
+summary{cursor:pointer;font:700 1.1rem Fredoka,sans-serif;min-height:28px}
 details p{margin:10px 0 0;color:var(--muted)}
+
 footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.9rem;border-top:2px solid var(--line)}
-@media(max-width:760px){.hero .grid,.two{grid-template-columns:1fr}.cover{order:-1;max-width:290px}}
+footer img{width:150px;height:auto}
+
+/* TABLET */
+@media(max-width:900px){
+  .hero .grid{gap:28px}
+  .two{gap:24px}
+}
+/* CELULAR */
+@media(max-width:760px){
+  .hero{padding:16px 0 40px}
+  .hero .grid,.two{grid-template-columns:1fr}
+  .cover{order:-1;max-width:260px}
+  .hero .grid>div{text-align:center}
+  .lead{margin-left:auto;margin-right:auto}
+  section{padding:40px 0}
+  .btn{display:block;width:100%;padding:16px 20px}
+  .price .btn{width:100%}
+  .sec-lead{margin-bottom:24px}
+}
+@media(max-width:380px){
+  .wrap{padding:0 14px}
+  h1 .yellow{-webkit-text-stroke-width:1.5px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-  </head>
-  <body vlink="#551A8B" text="#000000" link="#0000EE" bgcolor="#000000"
-    alink="#EE0000">
-    <header class="hero">
-      <div class="wrap">
-        <div align="center"><img
-            src="logosemfundo.png" alt=""
-            width="753" height="502"></div>
-        <div class="grid">
-          <div>
-            <h1><font color="#ffcc00">O&nbsp; Almanaque do</font> <em>Reizinho
-                Davi</em></h1>
-            <p class="lead">Aventuras, curiosidades bíblicas,
-              brincadeiras e pintura em 50 páginas para imprimir. Seu
-              filho se diverte e conhece a história de Davi, do pasto de
-              Belém até o Vale de Elá.</p>
-            <a class="btn buy" href="https://pay.kirvano.com/pl/b99d7dda-2da3-4979-b37f-e57fcab8987b">Quero
-              o almanaque por R$ 19,90</a>
-            <p class="small">PDF digital · Download imediato após o
-              pagamento · Imprima quantas vezes quiser</p>
-          </div>
-          <img class="cover"
-            src="capanova.jpg" alt="Capa de O
-            Grande Almanaque do Reizinho Davi: Davi com a harpa e as
-            ovelhas" width="896" height="1200">
-        </div>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="logosemfundo.png" alt="Alethinos" width="753" height="502">
+    <div class="grid">
+      <div>
+        <h1><span class="yellow">O Almanaque do</span> <em>Reizinho Davi</em></h1>
+        <p class="lead">Aventuras, curiosidades bíblicas, brincadeiras e pintura em 50 páginas para imprimir. Seu filho se diverte e conhece a história de Davi, do pasto de Belém até o Vale de Elá.</p>
+        <a class="btn buy" href="https://pay.kirvano.com/pl/b99d7dda-2da3-4979-b37f-e57fcab8987b">Quero o almanaque por R$ 19,90</a>
+        <p class="small">PDF digital · Download imediato após o pagamento · Imprima quantas vezes quiser</p>
       </div>
-    </header>
-    <main>
-      <section>
-        <div class="wrap">
-          <h2>Muita diversão em um só material</h2>
-          <p class="sec-lead">Atividades variadas para crianças que
-            gostam de colorir, resolver desafios e ouvir boas histórias.</p>
-          <div class="feat">
-            <div><span class="ic">🎨</span>
-              <h3>Desenhos para pintar</h3>
-              <p>Cenas da história de Davi com versículos: o pastor, a
-                harpa, a unção e o Vale de Elá.</p>
-            </div>
-            <div><span class="ic">🧩</span>
-              <h3>Labirintos</h3>
-              <p>Leve as ovelhas até a água, a harpa até o palácio e
-                Davi até as cinco pedras.</p>
-            </div>
-            <div><span class="ic">🔍</span>
-              <h3>Caça-palavras e cruzadinhas</h3>
-              <p>Treine a leitura e a escrita com palavras da história
-                bíblica.</p>
-            </div>
-            <div><span class="ic">🔢</span>
-              <h3>Letras e números</h3>
-              <p>Contas com ovelhas e pedrinhas, códigos secretos e
-                palavras embaralhadas.</p>
-            </div>
-            <div><span class="ic">👀</span>
-              <h3>Jogo dos 7 erros e ligue os pontos</h3>
-              <p>Atividades que estimulam atenção, coordenação e
-                concentração.</p>
-            </div>
-            <div><span class="ic">📜</span>
-              <h3>Curiosidades bíblicas</h3>
-              <p>Onde ficava Belém, o que um pastor carregava, quem foi
-                Samuel e por que Davi não teve medo.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="band">
-        <div class="wrap">
-          <h2>Uma jornada em 3 capítulos</h2>
-          <p class="sec-lead">Cada capítulo começa com uma página para
-            colorir e um versículo.</p>
-          <div class="chap">
-            <div><span class="n">Capítulo 1</span>
-              <h3>O Pequeno Pastor de Belém</h3>
-              <p>Conheça a família de Jessé, a mochila do pastor e a
-                coragem de Davi protegendo o rebanho.</p>
-            </div>
-            <div><span class="n">Capítulo 2</span>
-              <h3>A Harpa e a Unção</h3>
-              <p>O profeta Samuel, o óleo da unção, os instrumentos da
-                Bíblia e a música para o rei Saul.</p>
-            </div>
-            <div><span class="n">Capítulo 3</span>
-              <h3>Davi contra o Gigante Golias</h3>
-              <p>O Vale de Elá, a armadura pesada, as cinco pedras e a
-                fé que vence o medo.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div class="wrap two">
-          <div>
-            <h2>Jogo da memória para recortar</h2>
-            <p class="sec-lead">Imprima, recorte e brinque em família: 6
-              pares de cartas com Davi, Golias, Samuel, Saul, Jonatã e a
-              ovelhinha.</p>
-          </div>
-          <ul class="ok">
-            <li>Instruções de montagem incluídas</li>
-            <li>Cartas coloridas prontas para imprimir em A4</li>
-            <li>Ótimo para igreja infantil, escola bíblica e casa</li>
-          </ul>
-        </div>
-      </section>
-      <section class="band">
-        <div class="wrap two">
-          <div>
-            <h2>Para pais e professores</h2>
-            <p class="sec-lead">Um material que ocupa o tempo das
-              crianças com conteúdo de valor.</p>
-          </div>
-          <ul class="ok">
-            <li>Aprendizado com versículos e referências bíblicas</li>
-            <li>Textos curtos e linguagem simples</li>
-            <li>Reúne leitura, lógica, coordenação e criatividade</li>
-            <li>Use em casa, na escola dominical ou em aulas de reforço</li>
-          </ul>
-        </div>
-      </section>
-      <section id="comprar">
-        <div class="wrap">
-          <div class="price">
-            <h2>Leve o Volume 1 hoje</h2>
-            <div class="old">De R$ 39,90</div>
-            <div class="now">R$ 19,90</div>
-            <ul>
-              <li>✓ PDF com 50 páginas</li>
-              <li>✓ Download imediato</li>
-              <li>✓ Imprima quantas vezes quiser</li>
-            </ul>
-            <a class="btn buy" href="https://pay.kirvano.com/pl/b99d7dda-2da3-4979-b37f-e57fcab8987b">Comprar
-              agora</a>
-            <p class="small">Pagamento seguro. Você recebe o arquivo no
-              seu e-mail.</p>
-          </div>
-        </div>
-      </section>
-      <section class="band">
-        <div class="wrap" style="max-width:720px">
-          <h2>Perguntas frequentes</h2>
-          <br>
-          <details>
-            <summary>Como recebo o material?</summary>
-            <p>Logo após a confirmação do pagamento, você recebe o link
-              para baixar o PDF no e-mail cadastrado.</p>
-          </details>
-          <details>
-            <summary>É um livro físico?</summary>
-            <p>Não. É um arquivo digital em PDF para você imprimir em
-              casa ou em uma gráfica.</p>
-          </details>
-          <details>
-            <summary>Qual a idade indicada?</summary>
-            <p>É ideal para crianças em fase de alfabetização, com a
-              ajuda de um adulto nas atividades de leitura e escrita.</p>
-          </details>
-          <details>
-            <summary>Posso imprimir mais de uma vez?</summary>
-            <p>Sim. Imprima quantas cópias precisar para seus filhos ou
-              alunos. A revenda ou o compartilhamento do arquivo não é
-              permitido.</p>
-          </details>
-          <details>
-            <summary>Qual papel devo usar?</summary>
-            <p>Papel sulfite A4 serve para as atividades. Para o jogo da
-              memória, use gramatura acima de 180 g/m².</p>
-          </details>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="wrap">
-        <div class="brand"><img src="logosemfundo.png" width="150" height="102" alt=""/>&nbsp;</div>
-        <p>Conteúdo, educação e jogos. © Alethinos. Todos os direitos
-          reservados.</p>
+      <img class="cover" src="capanova.jpg" alt="Capa de O Grande Almanaque do Reizinho Davi: Davi com a harpa e as ovelhas" width="896" height="1200">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Muita diversão em um só material</h2>
+      <p class="sec-lead">Atividades variadas para crianças que gostam de colorir, resolver desafios e ouvir boas histórias.</p>
+      <div class="feat">
+        <div><span class="ic">🎨</span><h3>Desenhos para pintar</h3><p>Cenas da história de Davi com versículos: o pastor, a harpa, a unção e o Vale de Elá.</p></div>
+        <div><span class="ic">🧩</span><h3>Labirintos</h3><p>Leve as ovelhas até a água, a harpa até o palácio e Davi até as cinco pedras.</p></div>
+        <div><span class="ic">🔍</span><h3>Caça-palavras e cruzadinhas</h3><p>Treine a leitura e a escrita com palavras da história bíblica.</p></div>
+        <div><span class="ic">🔢</span><h3>Letras e números</h3><p>Contas com ovelhas e pedrinhas, códigos secretos e palavras embaralhadas.</p></div>
+        <div><span class="ic">👀</span><h3>Jogo dos 7 erros e ligue os pontos</h3><p>Atividades que estimulam atenção, coordenação e concentração.</p></div>
+        <div><span class="ic">📜</span><h3>Curiosidades bíblicas</h3><p>Onde ficava Belém, o que um pastor carregava, quem foi Samuel e por que Davi não teve medo.</p></div>
       </div>
-    </footer>
-  </body>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Uma jornada em 3 capítulos</h2>
+      <p class="sec-lead">Cada capítulo começa com uma página para colorir e um versículo.</p>
+      <div class="chap">
+        <div><span class="n">Capítulo 1</span><h3>O Pequeno Pastor de Belém</h3><p>Conheça a família de Jessé, a mochila do pastor e a coragem de Davi protegendo o rebanho.</p></div>
+        <div><span class="n">Capítulo 2</span><h3>A Harpa e a Unção</h3><p>O profeta Samuel, o óleo da unção, os instrumentos da Bíblia e a música para o rei Saul.</p></div>
+        <div><span class="n">Capítulo 3</span><h3>Davi contra o Gigante Golias</h3><p>O Vale de Elá, a armadura pesada, as cinco pedras e a fé que vence o medo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>Jogo da memória para recortar</h2>
+        <p class="sec-lead">Imprima, recorte e brinque em família: 6 pares de cartas com Davi, Golias, Samuel, Saul, Jonatã e a ovelhinha.</p>
+      </div>
+      <ul class="ok">
+        <li>Instruções de montagem incluídas</li>
+        <li>Cartas coloridas prontas para imprimir em A4</li>
+        <li>Ótimo para igreja infantil, escola bíblica e casa</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap two">
+      <div>
+        <h2>Para pais e professores</h2>
+        <p class="sec-lead">Um material que ocupa o tempo das crianças com conteúdo de valor.</p>
+      </div>
+      <ul class="ok">
+        <li>Aprendizado com versículos e referências bíblicas</li>
+        <li>Textos curtos e linguagem simples</li>
+        <li>Reúne leitura, lógica, coordenação e criatividade</li>
+        <li>Use em casa, na escola dominical ou em aulas de reforço</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="comprar">
+    <div class="wrap">
+      <div class="price">
+        <h2>Leve o Volume 1 hoje</h2>
+        <div class="old">De R$ 39,90</div>
+        <div class="now">R$ 19,90</div>
+        <ul>
+          <li>✓ PDF com 50 páginas</li>
+          <li>✓ Download imediato</li>
+          <li>✓ Imprima quantas vezes quiser</li>
+        </ul>
+        <a class="btn buy" href="https://pay.kirvano.com/pl/b99d7dda-2da3-4979-b37f-e57fcab8987b">Comprar agora</a>
+        <p class="small">Pagamento seguro. Você recebe o arquivo no seu e-mail.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap" style="max-width:720px">
+      <h2 style="margin-bottom:24px">Perguntas frequentes</h2>
+      <details>
+        <summary>Como recebo o material?</summary>
+        <p>Logo após a confirmação do pagamento, você recebe o link para baixar o PDF no e-mail cadastrado.</p>
+      </details>
+      <details>
+        <summary>É um livro físico?</summary>
+        <p>Não. É um arquivo digital em PDF para você imprimir em casa ou em uma gráfica.</p>
+      </details>
+      <details>
+        <summary>Qual a idade indicada?</summary>
+        <p>É ideal para crianças em fase de alfabetização, com a ajuda de um adulto nas atividades de leitura e escrita.</p>
+      </details>
+      <details>
+        <summary>Posso imprimir mais de uma vez?</summary>
+        <p>Sim. Imprima quantas cópias precisar para seus filhos ou alunos. A revenda ou o compartilhamento do arquivo não é permitido.</p>
+      </details>
+      <details>
+        <summary>Qual papel devo usar?</summary>
+        <p>Papel sulfite A4 serve para as atividades. Para o jogo da memória, use gramatura acima de 180 g/m².</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logosemfundo.png" width="150" height="102" alt="Alethinos">
+    <p>Conteúdo, educação e jogos. © Alethinos. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
 </html>
